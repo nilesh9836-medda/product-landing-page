@@ -48,7 +48,7 @@ product-landing-page/
 │
 ├── index.html
 │
-├── css/
+├── style/
 │   └── style.css
 │
 ├── js/
