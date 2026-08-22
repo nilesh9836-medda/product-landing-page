@@ -873,26 +873,39 @@ section.faq {
   color: grey;
 }
 
-.faq details {
-  display: inline-block;
-  width: 50%;
-  font-size: 1.5rem;
-  cursor: pointer;
-  padding: 0.5rem 2.5rem;
-  border-radius: 1.8rem;
-  margin-bottom: 0.5rem;
-}
+.faq-item {
+      background: #ffffff;
+      margin-bottom: 1.5rem;
+      border-radius: 4px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      overflow: hidden;
+    }
 
-.faq details:hover {
-  background-color: #fdecec;
-  color: #c62828;
-}
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 1.5rem;
+      background-color: none;
+      border: none;
+      font-size: 1.6rem;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+    }
 
-.faq details p {
-  margin-top: 0.7rem;
-  position: relative;
-  left: 2rem;
-}
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+      padding: 0 1.5rem;
+      font-size: 1.5rem;
+      color: #666666;
+    }
+
+    .faq-answer p {
+      padding-bottom: 1.5rem;
+    }
 
 
 /*======
