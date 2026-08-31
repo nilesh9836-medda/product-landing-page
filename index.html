@@ -8,6 +8,11 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preload" href="assets/images/nexth-name-1.webp" as="image" fetchpriority="high">
+        <link rel="preload" href="assets/images/nexth-name-30.webp" as="image" fetchpriority="high">
+        <link rel="preload" href="/assets/images/watch-640.webp" as="image" fetchpriority="high">
+        <link rel="preload" href="/assets/images/watch-375.webp" as="image" fetchpriority="high">
+
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">      
 
         <title>A New Futuristic Wristwatch | NEXTH</title>
@@ -17,7 +22,7 @@
         <header id="header">
             <nav id="navbar" class="navbar">
                 <a href="#" title="nexth.org" class="brand">
-                    <img src="assets/images/nexth-name.webp" alt="NEXTH">
+                    <img src="/assets/images/nexth-name-1.webp" alt="NEXTH" srcset="/assets/images/nexth-name-30.webp 720w" height="42px" width="auto" fetchpriority="high">
                 </a>
 
                 <button type="button"  id="hamburger">&equiv;</button>
@@ -73,7 +78,7 @@
                 </div>
 
                 <figure class="hero-image">
-                    <img src="assets/images/watch.png" alt="Futuristic and stylist wristwatch of NEXTH">
+                    <img src="/assets/images/watch-640.webp" alt="Futuristic and stylist wristwatch of NEXTH" srcset="/assets/images/watch-375.webp 720w" width="auto" height="640px">
                 </figure>
             </section>
 
@@ -169,7 +174,7 @@
             <!--Product Showcase-->
             <section class="specifications" id="specifications">
                 <figure class="specific-image">
-                    <img src="assets/images/watch.png" alt="Futuristic and stylist wristwatch of NEXTH">
+                    <img src="assets/images/watch.png" alt="Futuristic and stylist wristwatch of NEXTH" loading="lazy">
                 </figure>
 
                 <div class="specific-desc">

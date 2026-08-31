@@ -28,6 +28,7 @@ body {
   display: flex;
   flex-direction: column;
   font-family: 'Inter', sans-serif;
+  font-display: swap;
   align-items: center;
 }
 
